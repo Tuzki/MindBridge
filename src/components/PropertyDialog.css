@@ -1,0 +1,139 @@
+.property-dialog-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: default;
+}
+
+.property-dialog {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(204, 204, 204, 0.8);
+  backdrop-filter: blur(6px);
+  cursor: grab;
+  border-radius: 8px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.18);
+  width: 320px;
+  max-height: calc(100% - 80px);
+  display: flex;
+  flex-direction: column;
+  outline: none;
+}
+
+.property-dialog.dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+.property-dialog input,
+.property-dialog select,
+.property-dialog textarea,
+.property-dialog button,
+.property-dialog label {
+  cursor: auto;
+}
+
+.color-swatch {
+  cursor: pointer;
+}
+
+.dialog-header {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-bottom: 1px solid #eee;
+  flex-shrink: 0;
+}
+
+.dialog-title {
+  font-size: 12px;
+  font-weight: bold;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.dialog-body {
+  padding: 8px 12px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.dialog-form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #555;
+}
+
+.form-field-row {
+  flex-direction: row;
+}
+
+.form-label {
+  font-size: 11px;
+  color: #2c3e50;
+  min-width: 82px;
+}
+
+.form-input {
+  width: 170px;
+  padding: 2px 6px;
+  font-size: 11px;
+  border: 1px solid #ddd;
+  border-radius: 2px;
+  background: #fafafa;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #3498db;
+  background: #fff;
+}
+
+.form-input:disabled {
+  opacity: 0.5;
+  background: #f0f0f0;
+}
+
+.form-hint {
+  font-size: 9px;
+  color: #95a5a6;
+  padding-left: 4px;
+}
+
+.color-swatch-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+
+.color-swatch {
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid #ddd;
+  border-radius: 3px;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.1s;
+}
+
+.color-swatch:hover {
+  transform: scale(1.15);
+  border-color: #3498db;
+}
+
+.color-swatch.selected {
+  border-color: #111827;
+  border-width: 2.5px;
+  transform: scale(1.1);
+}

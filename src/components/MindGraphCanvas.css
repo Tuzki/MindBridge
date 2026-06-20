@@ -1,0 +1,74 @@
+.mindgraph-canvas {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  background: #fafafa;
+}
+
+.canvas-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.canvas-svg.wire-mode,
+.canvas-svg.node-mode {
+  cursor: crosshair;
+}
+
+.canvas-mode-indicator {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: rgba(35, 48, 62, 0.58);
+  background: none;
+  border: none;
+  padding: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+.shortcut-hints {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  z-index: 20;
+  font-size: 11px;
+  line-height: 1.45;
+  font-weight: 500;
+  color: rgba(35, 48, 62, 0.52);
+  pointer-events: none;
+  user-select: none;
+  text-align: left;
+}
+
+.shortcut-hints strong {
+  font-weight: 700;
+  display: inline-block;
+  min-width: 38px;
+  margin-right: 4px;
+  color: rgba(35, 48, 62, 0.62);
+}
+
+.shortcut-gap {
+  height: 6px;
+}
+
+.shape-hitbox {
+  pointer-events: all;
+  cursor: pointer;
+}
+
+.wire-hitbox {
+  pointer-events: stroke;
+  cursor: pointer;
+}
+
+.wire-hitbox:hover {
+  stroke: rgba(231, 76, 60, 0.15);
+}
