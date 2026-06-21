@@ -113,9 +113,10 @@ docs/
 | Ctrl/Cmd + N | New document |
 | Ctrl/Cmd + O | Open document |
 | Ctrl/Cmd + S | Save document |
+| Ctrl/Cmd + Shift + S | Save As |
 | Esc | Select mode / cancel current operation |
 | N | Node mode |
-| E | Edge mode |
+| L | Line mode |
 | G | Toggle grid |
 | Ctrl/Cmd + C | Copy selected node |
 | Ctrl/Cmd + V | Paste node |
