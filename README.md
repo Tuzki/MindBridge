@@ -56,6 +56,10 @@ npm run test
 - [Contributing](.github/CONTRIBUTING.md)
 - [Security policy](.github/SECURITY.md)
 
+## License
+
+MindBridge is licensed under the Apache License 2.0. See `LICENSE` for details.
+
 ## File format
 
 MindBridge saves documents as `.mindbridge.mmd` files. The file contains visible Mermaid text followed by an embedded MindBridge source block in Mermaid comments.

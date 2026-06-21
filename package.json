@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.1.0",
   "description": "A canvas-first Mermaid flowchart editor with lossless .mindbridge.mmd documents.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
